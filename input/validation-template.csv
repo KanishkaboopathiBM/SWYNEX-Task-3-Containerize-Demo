@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 valid records,24 valid records and 0 invalid records,PASS,test-1-normal-input.png
+T02,Missing or empty input,Empty CSV error,ERROR: Input CSV is empty,PASS,test-2-empty-input.png
+T03,Constraint violation,Negative duration rejected,1 invalid record detected: Row 2 Negative duration,PASS,test-3-invalid-data.png
